@@ -6,6 +6,8 @@ on Mars, follow the energy, and race a solar sail to Alpha Centauri.
 
 <img src="docs/img/home_picture.png" width="420" alt="Newton's cannon, simulated">
 
+**[▶ Try the streamlit app - https://space-physics-sim.streamlit.app](https://space-physics-sim.streamlit.app)** 
+
 ## Pages
 
 | Page | What you can try |
@@ -72,10 +74,12 @@ circular speed √(gR²/r), escape speed √(2gR²/r), terminal velocity √(2mg
 the rocket equation u ln(m₀/m_f), the range u² sin 2θ/g, and the sail's top speed √(2a₀r₀).
 They also check that energy is conserved in every simulation.
 
-## Deploy
 
-On [Streamlit Community Cloud](https://streamlit.io/cloud), create a new app from this
-repository with `Home.py` as the main file.
+## Deploy your own copy
+
+Fork this repository, then on [Streamlit Community Cloud](https://streamlit.io/cloud)
+create a new app from your fork with `Home.py` as the main file.
+
 
 ## Further reading
 
